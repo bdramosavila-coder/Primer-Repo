@@ -15,6 +15,8 @@ namespace EcoSystem.Data
 
         public DbSet<Categoria> Categorias { get; set; } = null!;
 
+        public DbSet<User> Users { get; set; } = null!;
+
         protected override void OnModelCreating(
             ModelBuilder modelBuilder)
         {

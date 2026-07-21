@@ -1,11 +1,13 @@
 using EcoSystem.Business.Interfaces;
 using EcoSystem.Data.Models;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
 namespace EcoSystem.API.Controllers
 {
     [ApiController]
     [Route("api/[controller]")]
+    [Authorize(Roles = "Admin")]
     public class ProductosController : ControllerBase
     {
         private readonly IProductoService _productoService;
